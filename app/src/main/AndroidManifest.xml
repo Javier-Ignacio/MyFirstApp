@@ -13,6 +13,9 @@
         android:theme="@style/Theme.MyFirstApp"
         tools:targetApi="31">
         <activity
+            android:name=".Class_03_MainActivity2"
+            android:exported="false" />
+        <activity
             android:name=".Class_03_MainActivity"
             android:exported="true">
             <intent-filter>
